@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>アドバイザーマッチングアプリ</title>
+ <link rel="stylesheet" href="/public/styles.css">
+</head>
+<body>
+
+      <div class="header">
+        <img src="/public/logo.png" alt="ポリテクセンター宮城ロゴ" class="logo" id="logo">
+    </div>
+
+
+  <div class="container">
+    <h1>アドバイザーマッチングアプリ</h1>
+
+    <div class="login-form">
+      <input type="text" placeholder="ユーザー ネーム" id="username">
+      <input type="password" placeholder="パスワード" id="password">
+      <button class="btn gray" onclick="login()">ログイン</button>
+
+       <button class="btn orange" onclick="register()">初めての方はコチラから新規登録</button>
+    </div>
+  </div>
+
+  <!-- JSはscriptタグで読み込む -->
+   <script src="/public/app.js"></script>
+</body>
+</html>
