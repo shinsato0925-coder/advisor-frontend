@@ -1,0 +1,949 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: #f9f9f9;
+}
+
+.container {
+  margin-top: 50px;
+}
+
+h1 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.btn {
+  display: block;
+  width: 300px;
+  margin: 10px auto;
+  padding: 15px;
+  font-size: 18px;
+  border: none;
+  cursor: pointer;
+}
+
+.orange {
+  background-color: #ff6600;
+  color: white;
+}
+
+.yellow {
+  background-color: #ffcc00;
+  color: black;
+}
+
+.gray {
+  background-color: #2196F3;
+  color: white;
+}
+
+.login-form {
+  margin-top: 20px;
+}
+
+.login-form input {
+  display: block;
+  width: 280px;
+  margin: 10px auto;
+  padding: 10px;
+  font-size: 16px;
+}
+
+
+
+
+
+/* tnew.htmlよ～ */
+
+/* 基本的なリセットとフォント設定 */
+body.tnew {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f0f0;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;    /* 縦方向に中央揃え */
+    min-height: 100vh;
+    width: 100%;                /* 画面幅いっぱいに広げる */
+}
+
+/* ヘッダーエリアのスタイル */
+.header {
+    width: 100%;
+    padding: 15px 0;
+    text-align: center;
+    border-bottom: 2px solid #ccc;
+    background-color: #fff;
+}
+
+.logo {
+    max-width: 300px; 
+    height: auto;
+}
+
+/* フォーム全体のコンテナ */
+.container {
+    width: 90%;
+    max-width: 500px;
+    margin-top: 30px;
+    padding: 100px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* 新規登録画面のタイトル（黄色のボックス） */
+.title-box {
+    background-color: #FFC107; /* 黄色/オレンジ */
+    color: #333;
+    text-align: center;
+    padding: 15px;
+    font-size: 24px;
+    margin-bottom: 30px;
+    border-radius: 4px;
+}
+
+/* ユーザーネームとパスワードのラベル（水色のボックス） */
+.input-label {
+    display: block;
+    background-color: #2196F3; /* 水色 */
+    color: white;
+    padding: 10px;
+    margin-bottom: 5px;
+    font-size: 18px;
+    text-align: center;
+    border-radius: 4px 4px 0 0;
+}
+
+/* テキスト入力フィールド */
+.input-group input[type="text"],
+.input-group input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+    border-radius: 0 0 4px 4px;
+    font-size: 16px;
+    margin-top: -1px;
+}
+
+/* 登録ボタン */
+.register-btn {
+    background-color: #007BFF; 
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 18px;
+    display: block;
+    margin-left: auto; 
+    width: 150px;
+    float: right;
+}
+
+.register-btn:hover {
+    background-color: #0056b3;
+}
+
+
+/* --- トースト通知のスタイル --- */
+.toast {
+    visibility: hidden; /* 初期状態では非表示 */
+    min-width: 250px;
+    background-color: #333; 
+    color: #fff; 
+    text-align: center;
+    border-radius: 8px;
+    padding: 16px;
+    position: fixed; /* 画面上の固定位置に表示 */
+    z-index: 1000; /* 最前面に表示 */
+    left: 50%;
+    transform: translateX(-50%) translateY(20px); /* 中央揃えと初期位置 */
+    bottom: 30px; 
+    font-size: 17px;
+    opacity: 0; 
+    transition: opacity 0.5s, transform 0.5s; /* アニメーションの設定 */
+}
+
+/* showクラスが付いたときに表示する */
+.toast.show {
+    visibility: visible; 
+    opacity: 1; 
+    transform: translateX(-50%) translateY(0); /* 上にスライドイン */
+}
+
+
+/* ヘッダーのロゴ！！ */
+.header {
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #fff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.logo {
+  height: 50px;
+  width: auto;
+}
+
+.container {
+  margin-top: 120px; /* タイトルとの間隔を広げる（元は30px） */
+}
+
+
+/* ログインボタン */
+.login-form .btn.orange {
+  margin-top: 50px; /* ログインボタンとの間隔 */
+}
+
+
+/* aselect.html用！！ */
+.aselect-container {
+    width: 90%;
+    max-width: 600px;
+    margin-top: 120px;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.aselect-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.aselect-btn {
+    background-color: #ff6600; /* オレンジ */
+    color: #fff;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 20px 40px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2); /* 立体感 */
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.aselect-btn:hover {
+    background-color: #e65c00; /* 濃いオレンジ */
+    transform: translateY(-3px); /* ホバーで少し浮く */
+}
+
+.aselect-btn:active {
+    transform: translateY(1px); /* クリック時に沈む */
+}
+
+
+
+/* t.htmlとedit.html */
+
+/* 全体リセット */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body.t {
+  font-family: "Segoe UI", sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ヘッダー */
+.header {
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #004080;
+  color: #fff;
+}
+
+.logo {
+  height: 50px;
+  margin-right: 15px;
+}
+
+.page-title {
+  font-size: 1.5rem;
+}
+
+/* メインコンテナ：フォーム＋右側ボタン */
+.reservation-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch; /* 左右の高さを揃える */
+  max-width: 1000px;
+  margin: 100px auto 20px;
+  padding: 20px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  gap: 40px; /* 左右の間隔を広げる */
+}
+
+/* 左側フォーム */
+.reservation-left {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.info-block p {
+  text-align: left; /* 左揃え */
+  margin-bottom: 5px;
+}
+
+/* 訓練生詳細（横並び） */
+.trainee-details {
+  display: flex;
+  gap: 15px;
+}
+
+.trainee-details select {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  width: auto;           /* 内容に応じて伸びる */
+  min-width: 180px;      /* 最小幅 */
+  max-width: 100%;       /* 親要素を超えない */
+}
+
+.trainee-details div {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.trainee-details label {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.trainee-details input {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* セレクトとテキストエリア */
+.reservation-left select,
+.reservation-left textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.reservation-left label {
+  font-weight: bold;
+}
+
+textarea {
+  resize: vertical;
+}
+
+/* 右側ボタンエリア */
+.button-side {
+  flex: 1;
+  display: flex;
+  align-items: flex-end; /* 下揃えで自由入力欄と同じ高さ */
+  justify-content: center;
+}
+
+.button-group {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 200px;
+}
+
+/* ボタン共通 */
+button {
+  font-size: 1rem;
+  padding: 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* 戻るボタン */
+.btn-secondary {
+  background-color: #eee;
+  color: #333;
+  border: 1px solid #ccc;
+}
+
+.btn-secondary:hover {
+  background-color: #ddd;
+}
+
+/* 書類アップロードボタン */
+.btn-upload {
+  background-color: #ccc;
+  color: #333;
+  border: none;
+}
+
+.btn-upload:hover {
+  background-color: #bbb;
+}
+
+/* 予約完了ボタン */
+.btn-primary {
+  background-color: #004080;
+  color: #fff;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #003366;
+}
+
+/* 注意書き */
+.footer-note {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #666;
+  margin-top: 20px;
+}
+
+/* ======================== */
+/* アップロード済み書類表示用 */
+/* ======================== */
+
+#uploaded-files {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.uploaded-file {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: #f8f8f8;
+}
+
+.uploaded-file span {
+  font-size: 1rem;
+  color: #333;
+}
+
+.btn-delete-file {
+  background-color: #ff6666;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 6px 12px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.btn-delete-file:hover {
+  background-color: #e05555;
+}
+
+
+
+/* tfinish.htmlとeditfinish.html */
+/* 全体レイアウト */
+body.tande {
+  font-family: "Segoe UI", sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f9f9f9;
+}
+
+/* ヘッダー */
+.header {
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #fff;
+  border-bottom: 1px solid #ddd;
+}
+
+.logo {
+  height: 60px;
+}
+
+/* メインコンテナ */
+.finish-container {
+  margin: 120px auto 20px; 
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 100px;
+  max-width: 900px;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+/* 完了メッセージ */
+.finish-message {
+  flex: 1;
+  text-align: center;
+  font-size: 1.5rem;
+  color: #333;
+  border: 1px solid #ccc;
+  padding: 30px;
+  margin-right: 30px;
+  border-radius: 6px;
+  background-color: #fdfdfd;
+}
+
+/* ボタンエリア */
+.finish-button {
+  flex-shrink: 0;
+}
+
+.btn-primary {
+  background-color: #007bff;
+  color: #fff;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background-color: #0056b3;
+}
+
+
+
+/* ======================================================== */
+/* areserveview.html（アドバイザー側 予約詳細 表示専用画面） */
+/* ======================================================== */
+
+/* 入力不可の表示専用フィールド */
+.readonly-field {
+  background: #f7f7f7;
+  cursor: default;
+  color: #555;
+  border: 1px solid #ccc;
+}
+
+/* 書類がある場合に色を変えるボタン */
+.btn-has-file {
+  background-color: #4CAF50 !important;
+  color: white !important;
+}
+
+/* 右側ボタンのレイアウト（既存のものと整合性あり） */
+.button-side {
+  flex: 1;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.button-group {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 200px;
+}
+
+/* 書類確認ボタン（アップロードボタンを流用） */
+.btn-upload {
+  background-color: #ccc;
+  color: #333;
+  border: none;
+}
+
+.btn-upload:hover {
+  background-color: #bbb;
+}
+
+
+
+
+/* tselect.htmlよ～ */
+body.tselect {
+    font-family: Arial, sans-serif;
+    margin: 40px;
+}
+
+.container {
+    max-width: 800px;
+    margin: 100 auto;
+}
+
+h1 {
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+p {
+    margin-top: 20px;
+    margin-bottom: 8px;
+}
+
+/* === アドバイザーグループを横に並べるための設定（Flexbox） === */
+.advisor-selection {
+    display: flex; 
+    flex-direction: row; 
+    gap: 30px; 
+    margin-bottom: 30px;
+}
+
+.advisor-group {
+    flex: 1; 
+    border: 1px solid #eee;
+    padding: 10px;
+}
+
+.advisor-group p {
+    margin-top: 0;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.advisor-button {
+    /* アドバイザーボタンのデザインを画像に合わせて調整 */
+    background-color: #f0f0f0;
+    border: 1px solid #ccc;
+    padding: 10px 15px; /* 高さ調整 */
+    cursor: pointer;
+    display: block; 
+    width: 100%;
+    box-sizing: border-box;
+    font-size: 16px;
+    text-align: center;
+}
+
+/* === 予約管理ボタンエリアの設定 === */
+.reservation-link {
+    margin-top: 30px;
+    font-weight: bold;
+    color: #333;
+    text-align: center; /* 中央寄せ */
+}
+
+.reservation-actions {
+    margin-top: 10px;
+}
+
+.reservation-management-button {
+    width: 100%;
+    padding: 15px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border: 1px solid #0056b3;
+    background-color: #007bff;
+    color: white;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+/* === over1~3.htmlのスタイルシート === */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+}
+th, td {
+  border: 1px solid #666;
+  padding: 5px;
+}
+th {
+  background: #f0f0f0;
+}
+.clickable {
+  cursor: pointer;
+}
+.nav-buttons {
+  text-align: center;
+  margin: 80px;
+}
+button {
+  padding: 8px 16px;
+  font-size: 16px;
+  margin: 5px;
+}
+
+
+/* aoverview.html用 */
+
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header img {
+  height: 50px;
+}
+.next-link {
+  font-size: 14px;
+  color: #007bff;
+  text-decoration: none;
+}
+.next-link:hover {
+  text-decoration: underline;
+}
+.calendar-container {
+  overflow-x: auto;
+  margin-top: 20px;
+}
+table {
+  border-collapse: collapse;
+  width: max-content;
+  min-width: 100%;
+}
+th, td {
+  border: 1px solid #333;
+  padding: 8px;
+  text-align: center;
+}
+th {
+  background: #f0f0f0;
+}
+footer {
+  margin-top: 20px;
+}
+.btn-back {
+  padding: 8px 16px;
+  background: #007bff;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+.btn-back:hover {
+  background: #0056b3;
+}
+
+
+/* schedule.css */
+
+/* ===================================================
+ * フォーム中央配置のための設定
+ * =================================================== */
+body {
+    font-family: 'Yu Gothic', YuGothic, 'Meiryo UI', sans-serif;
+    background-color: #f0f0f0; 
+    padding: 0; /* bodyの余白をリセット */
+    margin: 0;
+    
+    /* ★修正: 画面全体を使って中央に配置するためのFlexbox設定★ */
+    display: flex;
+    justify-content: center; /* 水平方向の中央 */
+    align-items: center;     /* 垂直方向の中央 */
+    min-height: 100vh;       /* 画面の高さいっぱいを使う */
+    width: 100vw;
+}
+
+/* フォームとカレンダー全体を囲むコンテナ */
+.main-wrapper {
+    /* 中央配置はbodyで制御するため、幅と余白のみ設定 */
+    width: 800px; /* 全体の最大幅 */
+    padding: 30px; /* 全体ラッパーに内側の余白を設定 */
+    
+    /* 中央配置はbodyが行うため、margin: 0 auto; は不要 */
+    margin: 0; 
+    
+    /* コンテンツが多い場合に備えて、背景と角丸を設定 */
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* ★フォーム全体を囲む白い枠のラッパー (画像の下部フォーム部分)★ */
+#inputFormWrapper { 
+    /* カレンダーとフォームを切り離すための上部余白 */
+    margin-top: 50px; 
+    
+    /* フォーム内の要素を中央に寄せるための調整 */
+    width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 30px; /* フォームの白い枠の内側の余白 */
+    
+    /* 画像の白い枠に合わせるための設定 */
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* ===================================================
+ * フォームセクションのCSS (カレンダーとの区別のため調整)
+ * =================================================== */
+.header-title {
+    text-align: center;
+    font-size: 18px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.input-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    height: 40px; 
+}
+
+.input-row-group {
+    margin-bottom: 20px;
+}
+
+.label-date {
+    width: 180px;
+    text-align: right;
+    padding-right: 10px;
+    font-size: 14px;
+}
+
+.time-group {
+    display: flex;
+    align-items: center;
+    margin-left: 50px;
+}
+
+.date-input {
+    width: 120px;
+    padding: 5px;
+    border: 1px solid #000;
+    box-sizing: border-box;
+    height: 30px;
+}
+
+.time-select {
+    width: 85px;
+    padding: 5px;
+    border: 1px solid #ccc;
+    height: 30px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+.time-separator {
+    margin: 0 5px;
+    padding: 5px;
+    height: 30px;
+    box-sizing: border-box;
+}
+
+.save-button-area {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 50px;
+}
+
+.save-button {
+    padding: 10px 30px;
+    font-size: 18px;
+    border: 1px solid #000;
+    background-color: #fff;
+    cursor: pointer;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* ===================================================
+ * カレンダーセクションのCSS
+ * =================================================== */
+.calendar-section {
+    width: 100%;
+    margin-bottom: 40px; 
+    text-align: center;
+}
+    
+.calendar-section table {
+    width: 750px;
+    border-collapse: collapse;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto; /* テーブルを中央寄せ */
+}
+.calendar-section th, .calendar-section td {
+    border: 1px solid #666;
+    padding: 5px;
+}
+
+/* 時間帯の列（最初のth）の幅を固定 */
+.calendar-section th:first-child {
+    width: 15%;
+}
+
+/* 日付の列（th と td）の幅を固定 */
+.calendar-section th[data-day], .calendar-section td {
+    width: 5.3%; 
+}
+
+/* 曜日の行の背景色 */
+.calendar-section th.day-of-week {
+    background: #e9e9e9; 
+}
+
+.calendar-section th {
+    background: #f0f0f0;
+}
+
+/* --- 土日祝日の色付け --- */
+.calendar-section .sunday {
+    color: red;
+}
+.calendar-section .saturday {
+    color: blue;
+}
+.calendar-section .holiday {
+    color: #990099; /* 祝日: 紫色 */
+}
+
+/* --- セルの状態 --- */
+.calendar-section .clickable {
+    cursor: pointer;
+}
+
+/* 予約不可（ー）のセルのスタイル */
+.calendar-section .unavailable { 
+    background-color: #ffcccc; /* 薄い赤 */
+    font-weight: bold;
+    color: #d9534f;
+}
+
+/* 祝日と土日の「ー」を、より祝日らしい色で区別 */
+.calendar-section .holiday.unavailable {
+    background-color: #f7e0ff; /* 祝日専用の薄い紫 */
+    color: #990099;
+}
+
+/* --- ナビゲーションボタン --- */
+.calendar-section .nav-buttons {
+    text-align: center;
+    margin: 20px;
+}
+.calendar-section button {
+    padding: 8px 16px;
+    font-size: 16px;
+    margin: 3px;
+}
